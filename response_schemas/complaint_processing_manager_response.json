@@ -1,0 +1,60 @@
+{
+  "agent_name": "Complaint Processing Manager",
+  "agent_id": "69e32f9b2d7e7178525c1496",
+  "description": "Coordinates end-to-end complaint filing \u2014 orchestrates evidence analysis, report generation, authority routing, validates for spam/duplicates, generates UCCP complaint ID, stores in MongoDB",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "complaint_id": "string",
+    "status": "string",
+    "category": "string",
+    "sub_category": "string",
+    "severity": "string",
+    "analysis_summary": "string",
+    "formal_report": "string",
+    "authority": {
+      "department": "string",
+      "officer_name": "string",
+      "state": "string",
+      "district": "string",
+      "phone": "string",
+      "email": "string",
+      "portal_url": "string",
+      "twitter_handle": "string",
+      "facebook_url": "string"
+    },
+    "citizen_rights": "string",
+    "suggested_action": "string"
+  },
+  "example_response": {
+    "complaint_id": "UCCP complaint ID (format: UCCP-YYYY-XXXXXX)",
+    "status": "Processing status",
+    "category": "Complaint category",
+    "sub_category": "Complaint sub-category",
+    "severity": "Severity level: Low, Medium, High, Critical",
+    "analysis_summary": "Summary of evidence analysis",
+    "formal_report": "Formal complaint report text",
+    "authority": {
+      "department": "sample string",
+      "officer_name": "sample string",
+      "state": "sample string",
+      "district": "sample string",
+      "phone": "sample string",
+      "email": "sample string",
+      "portal_url": "sample string",
+      "twitter_handle": "sample string",
+      "facebook_url": "sample string"
+    },
+    "citizen_rights": "Relevant citizen rights information",
+    "suggested_action": "Suggested corrective action"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

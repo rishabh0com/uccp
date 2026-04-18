@@ -1,0 +1,56 @@
+{
+  "agent_name": "Complaint Tracking Agent",
+  "agent_id": "69e32f9c15eab13e047dda92",
+  "description": "Retrieves complaint status, full timeline history, authority remarks, and resolution details",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "complaint_id": "string",
+    "current_status": "string",
+    "status_description": "string",
+    "filed_date": "string",
+    "last_updated": "string",
+    "timeline": [
+      {
+        "date": "string",
+        "status": "string",
+        "action": "string",
+        "remarks": "string",
+        "updated_by": "string"
+      }
+    ],
+    "authority_details": {
+      "department": "string",
+      "officer_name": "string",
+      "contact": "string"
+    },
+    "next_steps": "string",
+    "can_escalate": "boolean",
+    "escalation_info": "string"
+  },
+  "example_response": {
+    "complaint_id": "sample string",
+    "current_status": "sample string",
+    "status_description": "sample string",
+    "filed_date": "sample string",
+    "last_updated": "sample string",
+    "timeline": [
+      {
+        "date": "sample string",
+        "status": "sample string",
+        "action": "sample string",
+        "remarks": "sample string",
+        "updated_by": "sample string"
+      }
+    ],
+    "authority_details": {
+      "department": "sample string",
+      "officer_name": "sample string",
+      "contact": "sample string"
+    },
+    "next_steps": "sample string",
+    "can_escalate": false,
+    "escalation_info": "sample string"
+  }
+}

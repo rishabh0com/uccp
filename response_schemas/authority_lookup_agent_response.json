@@ -1,0 +1,52 @@
+{
+  "agent_name": "Authority Lookup Agent",
+  "agent_id": "69e32f9d7b7a3e70a55b4648",
+  "description": "Handles search and filter queries against authority directory \u2014 finds departments by state, category, or name, returns full contact details",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "results": [
+      {
+        "department": "string",
+        "officer_name": "string",
+        "designation": "string",
+        "state": "string",
+        "district": "string",
+        "jurisdiction": "string",
+        "phone": "string",
+        "email": "string",
+        "website": "string",
+        "twitter_handle": "string",
+        "facebook_url": "string",
+        "whatsapp": "string",
+        "avg_response_days": "number",
+        "resolution_rate": "number"
+      }
+    ],
+    "total_results": "number",
+    "search_query": "string"
+  },
+  "example_response": {
+    "results": [
+      {
+        "department": "sample string",
+        "officer_name": "sample string",
+        "designation": "sample string",
+        "state": "sample string",
+        "district": "sample string",
+        "jurisdiction": "sample string",
+        "phone": "sample string",
+        "email": "sample string",
+        "website": "sample string",
+        "twitter_handle": "sample string",
+        "facebook_url": "sample string",
+        "whatsapp": "sample string",
+        "avg_response_days": 0,
+        "resolution_rate": 0
+      }
+    ],
+    "total_results": 0,
+    "search_query": "sample string"
+  }
+}

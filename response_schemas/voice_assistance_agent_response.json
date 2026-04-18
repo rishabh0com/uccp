@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Assistance Agent",
+  "agent_id": "69e32f9c7b7a3e70a55b4644",
+  "description": "Conversational voice agent guiding citizens through complaint filing via spoken dialogue",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

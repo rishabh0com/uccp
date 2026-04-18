@@ -1,0 +1,38 @@
+{
+  "agent_name": "Civil News Agent",
+  "agent_id": "69e32f9c7b7a3e70a55b4646",
+  "description": "Searches the web for latest news articles related to civil problems in India, summarizes key articles with source links",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "articles": [
+      {
+        "headline": "string",
+        "summary": "string",
+        "source": "string",
+        "date": "string",
+        "category": "string",
+        "url": "string",
+        "is_breaking": "boolean"
+      }
+    ],
+    "last_updated": "string",
+    "total_articles": "number"
+  },
+  "example_response": {
+    "articles": [
+      {
+        "headline": "sample string",
+        "summary": "sample string",
+        "source": "sample string",
+        "date": "sample string",
+        "category": "sample string",
+        "url": "sample string",
+        "is_breaking": false
+      }
+    ],
+    "last_updated": "sample string",
+    "total_articles": 0
+  }
+}

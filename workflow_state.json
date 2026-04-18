@@ -1,0 +1,86 @@
+{
+  "app_name": "UCCP - Unified Civil Complaint Portal",
+  "agents": {
+    "complaint_manager": {
+      "agent_id": "69e32f9b2d7e7178525c1496",
+      "name": "Complaint Processing Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "file_output": true,
+      "managed_agents": [
+        "69e32f63f1d562d7f5c7dfb4",
+        "69e32f632d7e7178525c148f",
+        "69e32f642d7e7178525c1491"
+      ]
+    },
+    "evidence_agent": {
+      "agent_id": "69e32f63f1d562d7f5c7dfb4",
+      "name": "Evidence Analysis Agent",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6"
+    },
+    "report_agent": {
+      "agent_id": "69e32f632d7e7178525c148f",
+      "name": "Report Generation Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "routing_agent": {
+      "agent_id": "69e32f642d7e7178525c1491",
+      "name": "Authority Routing Agent",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "has_knowledge_base": true
+    },
+    "voice_agent": {
+      "agent_id": "69e32f9c7b7a3e70a55b4644",
+      "name": "Voice Assistance Agent",
+      "type": "voice",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "voice_config": {
+        "initiator": "human",
+        "language": "English",
+        "voice": "sage"
+      }
+    },
+    "news_agent": {
+      "agent_id": "69e32f9c7b7a3e70a55b4646",
+      "name": "Civil News Agent",
+      "type": "independent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "tracking_agent": {
+      "agent_id": "69e32f9c15eab13e047dda92",
+      "name": "Complaint Tracking Agent",
+      "type": "independent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6"
+    },
+    "lookup_agent": {
+      "agent_id": "69e32f9d7b7a3e70a55b4648",
+      "name": "Authority Lookup Agent",
+      "type": "independent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "has_knowledge_base": true
+    }
+  },
+  "knowledge_bases": {
+    "authority_directory_kb": {
+      "rag_id": "69e32f2bf46eb457ee3dd306",
+      "rag_name": "authoritydirectorykbvjas",
+      "used_by": ["69e32f642d7e7178525c1491", "69e32f9d7b7a3e70a55b4648"]
+    }
+  },
+  "database": {
+    "db_name": "app_ce8a176fa01de0a99ea7b757",
+    "collections": ["users", "complaints", "authorities", "status_logs"],
+    "env_vars": ["DATABASE_URL", "APP_JWT_SECRET", "DATABASE_NAME", "DATABASE_PROVIDER"]
+  }
+}
