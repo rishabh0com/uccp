@@ -128,7 +128,7 @@ const AGENTS = [
 
 export default function Page() {
   const [currentScreen, setCurrentScreen] = useState<ScreenName>("home");
-  const [showSample, setShowSample] = useState(false);
+  const [showSample, setShowSample] = useState(true);
   const [complaints, setComplaints] = useState<any[]>([]);
   const [newsArticles, setNewsArticles] = useState<any[]>([]);
   const [activeAgentId, setActiveAgentId] = useState<string | null>(null);
@@ -236,7 +236,7 @@ export default function Page() {
         <Navbar currentScreen={currentScreen} onNavigate={handleNavigate} />
 
         <div className="fixed top-20 right-4 z-40 flex items-center gap-2 bg-white/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-border shadow-sm">
-          <Label
+          {/* <Label
             htmlFor="sample-toggle"
             className="text-xs text-muted-foreground cursor-pointer"
           >
@@ -246,7 +246,7 @@ export default function Page() {
             id="sample-toggle"
             checked={showSample}
             onCheckedChange={setShowSample}
-          />
+          /> */}
         </div>
 
         <main className="pb-24">{renderScreen()}</main>
